@@ -11,10 +11,11 @@
 
 ### AI Coding 福利站导航 panxunying
 
-来源站点数：14，我们已收录：11
+来源站点数：15，我们已收录：11
 
 **未收录的新站候选：**
 
 - Redapi
 - ChatflowsAI
+- OpenMinds
 - Mirasim
