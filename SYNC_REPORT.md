@@ -11,7 +11,7 @@
 
 ### AI Coding 福利站导航 panxunying
 
-来源站点数：18，我们已收录：11
+来源站点数：19，我们已收录：11
 
 **未收录的新站候选：**
 
@@ -19,6 +19,7 @@
 - 🌐 直连镜像 · 仓库 · B 站联动
 - Redapi
 - KEY RUO
+- Muse
 - ChatflowsAI
 - OpenMinds
 - Mirasim
