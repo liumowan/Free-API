@@ -18,8 +18,8 @@
 - 🤖 配套多站自动签到插件
 - 🌐 直连镜像 · 仓库 · B 站联动
 - Redapi
+- Penguin Go
 - KEY RUO
 - Muse
-- ChatflowsAI
 - OpenMinds
 - Mirasim
