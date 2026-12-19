@@ -11,14 +11,16 @@
 
 ### AI Coding 福利站导航 panxunying
 
-来源站点数：21，我们已收录：11
+来源站点数：23，我们已收录：11
 
 **未收录的新站候选：**
 
 - 🤖 配套多站自动签到插件
 - 🌐 直连镜像 · 仓库 · B 站联动
+- 无限可能 API
 - Redapi
 - ChatflowsAI
+- 蚂蚁数科MaaS
 - 贾维斯
 - Penguin Go
 - KEY RUO
