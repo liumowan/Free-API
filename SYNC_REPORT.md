@@ -19,8 +19,8 @@
 - 🌐 直连镜像 · 仓库 · B 站联动
 - 无限可能 API
 - Redapi
+- 12ZX
 - ChatflowsAI
-- 蚂蚁数科MaaS
 - 贾维斯
 - Penguin Go
 - KEY RUO
