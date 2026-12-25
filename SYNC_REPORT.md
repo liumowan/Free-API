@@ -11,7 +11,7 @@
 
 ### AI Coding 福利站导航 panxunying
 
-来源站点数：22，我们已收录：11
+来源站点数：23，我们已收录：11
 
 **未收录的新站候选：**
 
@@ -20,6 +20,7 @@
 - 无限可能 API
 - OpenDesign Router
 - Redapi
+- Pirten 开发者计划
 - 12ZX
 - ChatflowsAI
 - 贾维斯
